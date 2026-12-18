@@ -1,0 +1,6 @@
+{
+  "name": "PulseDSP",
+  "description": "Global Android audio DSP engine with real-time processing, 15-band graphic equalizer, multi-band dynamics, and live spectrum analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
